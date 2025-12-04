@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="NexusFlow - Transform your digital presence with beautiful, high-converting websites">
+    <title>NexusFlow - Premium Digital Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <svg class="brand-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 2L2 9L16 16L30 9L16 2Z" fill="url(#navGradient1)" />
+                    <path d="M2 23L16 30L30 23L16 16L2 23Z" fill="url(#navGradient2)" />
+                    <defs>
+                        <linearGradient id="navGradient1" x1="2" y1="2" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366f1" />
+                            <stop offset="1" stop-color="#8b5cf6" />
+                        </linearGradient>
+                        <linearGradient id="navGradient2" x1="2" y1="16" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#8b5cf6" />
+                            <stop offset="1" stop-color="#ec4899" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="brand-text">NexusFlow</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-cta">Get Started</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Transform Your <span class="gradient-text">Digital Presence</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Build Beautiful, High-Converting Websites That Drive Results
+                </p>
+                <p class="hero-description">
+                    We combine cutting-edge design with powerful technology to create digital experiences that captivate
+                    your audience and accelerate your growth.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        Start Free Trial
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#testimonials" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M6 5L14 10L6 15V5Z" fill="currentColor" />
+                        </svg>
+                        Watch Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <svg class="hero-illustration" viewBox="0 0 500 500" fill="none">
+                        <circle cx="250" cy="250" r="200" fill="url(#heroGradient1)" opacity="0.2" />
+                        <circle cx="250" cy="250" r="150" fill="url(#heroGradient2)" opacity="0.3" />
+                        <rect x="150" y="150" width="200" height="200" rx="20" fill="url(#heroGradient3)"
+                            opacity="0.5" />
+                        <circle cx="250" cy="250" r="80" fill="white" opacity="0.9" />
+                        <path d="M250 200 L280 230 L250 260 L220 230 Z" fill="url(#heroGradient4)" />
+                        <defs>
+                            <linearGradient id="heroGradient1" x1="50" y1="50" x2="450" y2="450">
+                                <stop stop-color="#6366f1" />
+                                <stop offset="1" stop-color="#8b5cf6" />
+                            </linearGradient>
+                            <linearGradient id="heroGradient2" x1="100" y1="100" x2="400" y2="400">
+                                <stop stop-color="#8b5cf6" />
+                                <stop offset="1" stop-color="#ec4899" />
+                            </linearGradient>
+                            <linearGradient id="heroGradient3" x1="150" y1="150" x2="350" y2="350">
+                                <stop stop-color="#ec4899" />
+                                <stop offset="1" stop-color="#6366f1" />
+                            </linearGradient>
+                            <linearGradient id="heroGradient4" x1="220" y1="200" x2="280" y2="260">
+                                <stop stop-color="#6366f1" />
+                                <stop offset="1" stop-color="#ec4899" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+            <div class="section-header">
+                <span class="section-overline">Client Success Stories</span>
+                <h2 class="section-title">Trusted by Industry Leaders</h2>
+                <p class="section-description">
+                    Don't just take our word for it. Here's what our clients say about working with NexusFlow.
+                </p>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Card 1 -->
+                    <div class="testimonial-card active">
+                        <div class="quote-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M12 28C12 24.6863 14.6863 22 18 22V16C11.3726 16 6 21.3726 6 28V36C6 39.3137 8.68629 42 12 42H18C19.6569 42 21 40.6569 21 39V28C21 26.3431 19.6569 25 18 25H12V28Z"
+                                    fill="url(#quoteGradient1)" />
+                                <path
+                                    d="M33 28C33 24.6863 35.6863 22 39 22V16C32.3726 16 27 21.3726 27 28V36C27 39.3137 29.6863 42 33 42H39C40.6569 42 42 40.6569 42 39V28C42 26.3431 40.6569 25 39 25H33V28Z"
+                                    fill="url(#quoteGradient2)" />
+                                <defs>
+                                    <linearGradient id="quoteGradient1" x1="6" y1="16" x2="21" y2="42">
+                                        <stop stop-color="#6366f1" />
+                                        <stop offset="1" stop-color="#8b5cf6" />
+                                    </linearGradient>
+                                    <linearGradient id="quoteGradient2" x1="27" y1="16" x2="42" y2="42">
+                                        <stop stop-color="#8b5cf6" />
+                                        <stop offset="1" stop-color="#ec4899" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="star-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "NexusFlow transformed our online presence completely. Their team's expertise in both design
+                            and development resulted in a website that not only looks stunning but converts incredibly
+                            well. Our sales increased by 150% in just three months!"
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="32" fill="url(#avatarGradient1)" />
+                                    <text x="32" y="40" text-anchor="middle" fill="white" font-size="24"
+                                        font-weight="bold" font-family="Inter">SM</text>
+                                    <defs>
+                                        <linearGradient id="avatarGradient1" x1="0" y1="0" x2="64" y2="64">
+                                            <stop stop-color="#6366f1" />
+                                            <stop offset="1" stop-color="#8b5cf6" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="client-details">
+                                <h4 class="client-name">Sarah Mitchell</h4>
+                                <p class="client-role">CEO, TechVision Inc.</p>
+                                <div class="company-logo">
+                                    <span class="logo-text">TechVision</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M12 28C12 24.6863 14.6863 22 18 22V16C11.3726 16 6 21.3726 6 28V36C6 39.3137 8.68629 42 12 42H18C19.6569 42 21 40.6569 21 39V28C21 26.3431 19.6569 25 18 25H12V28Z"
+                                    fill="url(#quoteGradient3)" />
+                                <path
+                                    d="M33 28C33 24.6863 35.6863 22 39 22V16C32.3726 16 27 21.3726 27 28V36C27 39.3137 29.6863 42 33 42H39C40.6569 42 42 40.6569 42 39V28C42 26.3431 40.6569 25 39 25H33V28Z"
+                                    fill="url(#quoteGradient4)" />
+                                <defs>
+                                    <linearGradient id="quoteGradient3" x1="6" y1="16" x2="21" y2="42">
+                                        <stop stop-color="#6366f1" />
+                                        <stop offset="1" stop-color="#8b5cf6" />
+                                    </linearGradient>
+                                    <linearGradient id="quoteGradient4" x1="27" y1="16" x2="42" y2="42">
+                                        <stop stop-color="#8b5cf6" />
+                                        <stop offset="1" stop-color="#ec4899" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="star-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "Working with NexusFlow was an absolute pleasure. They took the time to understand our brand
+                            and delivered a digital experience that perfectly captures our vision."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="32" fill="url(#avatarGradient2)" />
+                                    <text x="32" y="40" text-anchor="middle" fill="white" font-size="24"
+                                        font-weight="bold" font-family="Inter">JC</text>
+                                    <defs>
+                                        <linearGradient id="avatarGradient2" x1="0" y1="0" x2="64" y2="64">
+                                            <stop stop-color="#8b5cf6" />
+                                            <stop offset="1" stop-color="#ec4899" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="client-details">
+                                <h4 class="client-name">James Chen</h4>
+                                <p class="client-role">Founder, CreativeSpace</p>
+                                <div class="company-logo">
+                                    <span class="logo-text">CreativeSpace</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M12 28C12 24.6863 14.6863 22 18 22V16C11.3726 16 6 21.3726 6 28V36C6 39.3137 8.68629 42 12 42H18C19.6569 42 21 40.6569 21 39V28C21 26.3431 19.6569 25 18 25H12V28Z"
+                                    fill="url(#quoteGradient5)" />
+                                <path
+                                    d="M33 28C33 24.6863 35.6863 22 39 22V16C32.3726 16 27 21.3726 27 28V36C27 39.3137 29.6863 42 33 42H39C40.6569 42 42 40.6569 42 39V28C42 26.3431 40.6569 25 39 25H33V28Z"
+                                    fill="url(#quoteGradient6)" />
+                                <defs>
+                                    <linearGradient id="quoteGradient5" x1="6" y1="16" x2="21" y2="42">
+                                        <stop stop-color="#6366f1" />
+                                        <stop offset="1" stop-color="#8b5cf6" />
+                                    </linearGradient>
+                                    <linearGradient id="quoteGradient6" x1="27" y1="16" x2="42" y2="42">
+                                        <stop stop-color="#8b5cf6" />
+                                        <stop offset="1" stop-color="#ec4899" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="star-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "The team at NexusFlow didn't just build us a website - they built us a growth engine. Their
+                            strategic approach has been instrumental in scaling our business."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="32" fill="url(#avatarGradient3)" />
+                                    <text x="32" y="40" text-anchor="middle" fill="white" font-size="24"
+                                        font-weight="bold" font-family="Inter">EP</text>
+                                    <defs>
+                                        <linearGradient id="avatarGradient3" x1="0" y1="0" x2="64" y2="64">
+                                            <stop stop-color="#ec4899" />
+                                            <stop offset="1" stop-color="#6366f1" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="client-details">
+                                <h4 class="client-name">Emily Parker</h4>
+                                <p class="client-role">Marketing Director, GrowthLab</p>
+                                <div class="company-logo">
+                                    <span class="logo-text">GrowthLab</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Previous testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="carousel-indicators" id="carouselIndicators">
+                        <button class="indicator active" data-index="0" aria-label="Go to testimonial 1"></button>
+                        <button class="indicator" data-index="1" aria-label="Go to testimonial 2"></button>
+                        <button class="indicator" data-index="2" aria-label="Go to testimonial 3"></button>
+                    </div>
+                    <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="trust-badges">
+                <div class="badge-item">
+                    <div class="badge-number">98%</div>
+                    <div class="badge-label">Client Satisfaction</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">250+</div>
+                    <div class="badge-label">Projects Delivered</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">15+</div>
+                    <div class="badge-label">Years Experience</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-number">50+</div>
+                    <div class="badge-label">Team Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-form-wrapper">
+                <h2 class="contact-heading">Let's Work Together</h2>
+                <p class="contact-subheading">Tell us about your project and we'll get back to you within 24 hours.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="fullName" class="form-label">Full Name <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path
+                                    d="M10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10ZM10 12C7.33 12 2 13.34 2 16V18H18V16C18 13.34 12.67 12 10 12Z"
+                                    fill="currentColor" />
+                            </svg>
+                            <input type="text" id="fullName" name="fullName" class="form-input" placeholder="John Doe"
+                                required>
+                        </div>
+                        <span class="error-message" id="fullNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M2 4L10 10L18 4M2 4H18V16H2V4Z" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="john@example.com" required>
+                        </div>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" class="form-textarea" rows="5"
+                            placeholder="Tell us about your project..." required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Send Message</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3 class="contact-info-title">Get In Touch</h3>
+                <p class="contact-info-description">Have a question? We'd love to hear from you.</p>
+
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Address</h4>
+                            <p>123 Business St, Suite 100<br>San Francisco, CA 94105</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12C2 16.991 5.657 21.128 10.438 21.878V14.891H7.898V12H10.438V9.797C10.438 7.291 11.93 5.907 14.215 5.907C15.309 5.907 16.453 6.102 16.453 6.102V8.562H15.193C13.95 8.562 13.563 9.333 13.563 10.124V12H16.336L15.893 14.891H13.563V21.878C18.343 21.128 22 16.991 22 12C22 6.477 17.523 2 12 2Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Email</h4>
+                            <p>hello@nexusflow.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
